@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lodging | Visit Taniti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">TI</div>
+        <div class="brand-text">
+          <span class="brand-title">TANITI</span>
+          <span class="brand-sub">Official Island Tourism</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle Menu">&#9776; Menu</button>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="dining.html" class="">Food & Dining</a></li>
+          <li><a href="lodging.html" class="active">Lodging</a></li>
+          <li><a href="activities.html" class="">Activities</a></li>
+          <li><a href="transportation.html" class="">Transportation</a></li>
+          <li><a href="faq.html" class="">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Lodging in Taniti</h1>
+      <p>From budget-friendly hostels to a four-star resort, find the right stay for your family or getaway.</p>
+      <div class="reassurance-badge">&#10003; Government-Inspected for Quality &amp; Safety (Strictly Regulated)</div>
+    </section>
+
+    <div class="container">
+      <div class="filter-bar" role="group" aria-label="Filter lodging types">
+        <button class="filter-btn active" data-filter="all">All Lodging</button>
+        <button class="filter-btn" data-filter="hotel">Family Hotels</button>
+        <button class="filter-btn" data-filter="resort">Four-Star Resort</button>
+        <button class="filter-btn" data-filter="bnb">Bed &amp; Breakfasts</button>
+        <button class="filter-btn" data-filter="hostel">Hostel</button>
+      </div>
+
+      <div class="card-grid-2">
+        <article class="card" data-category="hotel">
+          <div>
+            <span class="price-tag">$$ &bull; Est. $120&ndash;$180 / night</span>
+            <h2>Family-Owned Hotels</h2>
+            <p>Many small, family-owned hotels across Taniti City and near Merriton Landing offer welcoming, comfortable rooms ideal for families of all sizes.</p>
+          </div>
+          <button class="btn btn-primary btn-full" data-book="Book Family-Owned Hotel">Book Family Hotel</button>
+        </article>
+
+        <article class="card" data-category="resort">
+          <div>
+            <span class="price-tag">$$$$ &bull; Est. $280&ndash;$420 / night</span>
+            <h2>Four-Star Island Resort</h2>
+            <p>Taniti's one large, four-star resort provides full-service coastal amenities, spacious suites, and scenic views near Yellow Leaf Bay.</p>
+          </div>
+          <button class="btn btn-primary btn-full" data-book="Book Four-Star Resort">Book Four-Star Resort</button>
+        </article>
+
+        <article class="card" data-category="bnb">
+          <div>
+            <span class="price-tag">$$ &bull; Est. $110&ndash;$165 / night</span>
+            <h2>Bed &amp; Breakfasts</h2>
+            <p>A growing number of locally hosted bed and breakfasts offer personal island hospitality and relaxed neighborhood settings.</p>
+          </div>
+          <button class="btn btn-primary btn-full" data-book="Book Bed &amp; Breakfast">Book B&amp;B</button>
+        </article>
+
+        <article class="card" data-category="hostel">
+          <div>
+            <span class="price-tag">$ &bull; Est. $35&ndash;$55 / night</span>
+            <h2>Inexpensive Hostel</h2>
+            <p>A clean, budget-friendly hostel option inspected by the Tanitian government, great for solo travelers and cost-conscious visitors.</p>
+          </div>
+          <button class="btn btn-primary btn-full" data-book="Book Inexpensive Hostel">Book Hostel</button>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Taniti Government Tourism Department</h4>
+        <p>Your official guide to sandy beaches, tropical rainforests, Merriton Landing, and Taniti City.</p>
+      </div>
+      <div>
+        <h4>Visitor Support &amp; Inquiries</h4>
+        <p>Phone: <a href="tel:+15550192834">+1 (555) 019-2834</a></p>
+        <p>Email: <a href="mailto:visitors@taniti-tourism.gov">visitors@taniti-tourism.gov</a></p>
+        <p>Hours: Daily, 8:00 AM &ndash; 8:00 PM (Local Time)</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="lodging.html">Book Lodging</a> &bull; <a href="transportation.html">Rent a Car</a> &bull; <a href="faq.html">Travel FAQ</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Taniti Government Tourism Department | Privacy &amp; Terms
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalItemTitle">
+    <div class="modal">
+      <h2 id="modalItemTitle">Request a Reservation</h2>
+      <p style="color:#475467; font-size:0.95rem;">Complete the quick form below to reserve your booking on Taniti.</p>
+      <form id="bookingForm">
+        <label for="guestName">Full Name</label>
+        <input type="text" id="guestName" placeholder="e.g., Jordan Taylor" required>
+        <label for="guestCount">Party Size</label>
+        <select id="guestCount">
+          <option>1–2 Guests</option>
+          <option selected>3–5 Guests (Family)</option>
+          <option>6+ Guests</option>
+        </select>
+        <label for="travelDate">Preferred Date</label>
+        <input type="date" id="travelDate" required>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary btn-full">Confirm Request</button>
+          <button type="button" class="btn btn-secondary" id="closeModalBtn">Close</button>
+        </div>
+      </form>
+      <div class="confirmation-msg" id="confirmationMsg">
+        Reservation request received! A Taniti visitor specialist will confirm your booking via email shortly.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

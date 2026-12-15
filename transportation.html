@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transportation | Visit Taniti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">TI</div>
+        <div class="brand-text">
+          <span class="brand-title">TANITI</span>
+          <span class="brand-sub">Official Island Tourism</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle Menu">&#9776; Menu</button>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="">Home</a></li>
+          <li><a href="dining.html" class="">Food & Dining</a></li>
+          <li><a href="lodging.html" class="">Lodging</a></li>
+          <li><a href="activities.html" class="">Activities</a></li>
+          <li><a href="transportation.html" class="active">Transportation</a></li>
+          <li><a href="faq.html" class="">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Getting To &amp; Around Taniti</h1>
+      <p>Arrival details for air and cruise travelers, airport rental cars, public transit hours, and walkable neighborhoods.</p>
+    </section>
+
+    <div class="container">
+      <div class="info-banner">
+        <h2 class="section-title">Arriving on Taniti</h2>
+        <p><strong>By Air:</strong> Almost all visitors arrive by air at Taniti's small airport, which accommodates small jets and propeller planes. The airport is currently expanding to welcome larger jets within the next few years.</p>
+        <p style="margin-top:0.5rem;"><strong>By Cruise Ship:</strong> A small cruise ship docks in Yellow Leaf Bay for one night per week.</p>
+      </div>
+
+      <div class="highlight-card">
+        <div style="max-width:650px;">
+          <span class="pill">Near Taniti Airport</span>
+          <h2 class="section-title" style="margin-bottom:0.35rem;">Airport Rental Cars</h2>
+          <p>Rental cars can be rented directly from a local rental agency located near the airport—the most convenient choice for families exploring the whole island.</p>
+        </div>
+        <button class="btn btn-primary" data-book="Reserve Airport Rental Car">Reserve Rental Car</button>
+      </div>
+
+      <h2 class="section-title">Local Ground Transportation</h2>
+      <p class="section-sub">Easy ways to travel within Taniti City, Merriton Landing, and beyond.</p>
+
+      <div class="card-grid">
+        <article class="card">
+          <div>
+            <span class="pill">5:00 AM &ndash; 11:00 PM Daily</span>
+            <h3>Public Buses (Taniti City)</h3>
+            <p>Public buses serve Taniti City and run every day from <strong>5:00 a.m. to 11:00 p.m.</strong> Private buses serve the rest of the island.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="pill">Citywide Service</span>
+            <h3>Taxis</h3>
+            <p>Taxis are readily available throughout Taniti City for quick point-to-point trips between hotels, dining, and beaches.</p>
+          </div>
+          <button class="btn btn-secondary btn-full" data-book="Schedule Taniti City Taxi">Request Taxi Info</button>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="pill">Helmets Required by Law</span>
+            <h3>Bike &amp; Helmet Rentals</h3>
+            <p>Bikes and helmets are available to rent from several local vendors. Please note that helmets are required by law when cycling.</p>
+          </div>
+          <button class="btn btn-secondary btn-full" data-book="Reserve Bike &amp; Helmet Rental">Reserve Bikes</button>
+        </article>
+      </div>
+
+      <div class="info-banner" style="margin-top:2rem;">
+        <h2 class="section-title">Walking &amp; Pedestrian Access</h2>
+        <p>Taniti City is fairly flat and very walkable. Many tourists stay in the area surrounding Merriton Landing, which is also easy to explore on foot.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Taniti Government Tourism Department</h4>
+        <p>Your official guide to sandy beaches, tropical rainforests, Merriton Landing, and Taniti City.</p>
+      </div>
+      <div>
+        <h4>Visitor Support &amp; Inquiries</h4>
+        <p>Phone: <a href="tel:+15550192834">+1 (555) 019-2834</a></p>
+        <p>Email: <a href="mailto:visitors@taniti-tourism.gov">visitors@taniti-tourism.gov</a></p>
+        <p>Hours: Daily, 8:00 AM &ndash; 8:00 PM (Local Time)</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="lodging.html">Book Lodging</a> &bull; <a href="transportation.html">Rent a Car</a> &bull; <a href="faq.html">Travel FAQ</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Taniti Government Tourism Department | Privacy &amp; Terms
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalItemTitle">
+    <div class="modal">
+      <h2 id="modalItemTitle">Request a Reservation</h2>
+      <p style="color:#475467; font-size:0.95rem;">Complete the quick form below to reserve your booking on Taniti.</p>
+      <form id="bookingForm">
+        <label for="guestName">Full Name</label>
+        <input type="text" id="guestName" placeholder="e.g., Jordan Taylor" required>
+        <label for="guestCount">Party Size</label>
+        <select id="guestCount">
+          <option>1–2 Guests</option>
+          <option selected>3–5 Guests (Family)</option>
+          <option>6+ Guests</option>
+        </select>
+        <label for="travelDate">Preferred Date</label>
+        <input type="date" id="travelDate" required>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary btn-full">Confirm Request</button>
+          <button type="button" class="btn btn-secondary" id="closeModalBtn">Close</button>
+        </div>
+      </form>
+      <div class="confirmation-msg" id="confirmationMsg">
+        Reservation request received! A Taniti visitor specialist will confirm your booking via email shortly.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Visit Taniti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">TI</div>
+        <div class="brand-text">
+          <span class="brand-title">TANITI</span>
+          <span class="brand-sub">Official Island Tourism</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle Menu">&#9776; Menu</button>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="dining.html" class="">Food & Dining</a></li>
+          <li><a href="lodging.html" class="">Lodging</a></li>
+          <li><a href="activities.html" class="">Activities</a></li>
+          <li><a href="transportation.html" class="">Transportation</a></li>
+          <li><a href="faq.html" class="">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <span class="hero-tag">Pacific Island Paradise &bull; Under 500 Sq. Miles</span>
+        <h1>Welcome to Taniti &mdash; Your Pacific Island Getaway</h1>
+        <p>Explore sandy and rocky beaches, a safe harbor, lush tropical rainforests, and a mountainous interior featuring a small, active volcano.</p>
+        <div class="hero-actions">
+          <a href="lodging.html" class="btn btn-primary">Find Lodging</a>
+          <a href="activities.html" class="btn btn-outline-light">Explore Activities</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="stats-strip">
+        <div class="stat-box">
+          <div class="stat-value">&lt; 500 sq mi</div>
+          <div class="stat-label">Varied Island Terrain</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">~20,000</div>
+          <div class="stat-label">Indigenous Residents</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">10 Restaurants</div>
+          <div class="stat-label">Local, American &amp; Pan-Asian</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">US Dollar</div>
+          <div class="stat-label">Euros &amp; Yen Also Accepted</div>
+        </div>
+      </div>
+
+      <div class="info-banner">
+        <h2 class="section-title">About the Island</h2>
+        <p>Taniti is a small, tropical island in the Pacific. While the island has an area of less than 500 square miles, the terrain is varied and includes both sandy and rocky beaches, a small but safe harbor, lush tropical rainforests, and a mountainous interior that includes a small, active volcano. Taniti has an indigenous population of about 20,000. Until a recent increase in tourism, most of the Tanitian economy was dominated by fishing or agriculture.</p>
+      </div>
+
+      <h2 class="section-title">Plan Your Trip</h2>
+      <p class="section-sub">Jump directly to lodging, attractions, dining, or transportation across Taniti.</p>
+
+      <div class="card-grid">
+        <article class="card">
+          <div>
+            <div class="card-visual" aria-hidden="true">&#127976;</div>
+            <h3>Where to Stay</h3>
+            <p>Compare government-inspected family-owned hotels, cozy B&amp;Bs, a four-star resort, and budget-friendly hostels.</p>
+          </div>
+          <a href="lodging.html" class="btn btn-primary btn-full">View Lodging</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-visual" aria-hidden="true">&#127796;</div>
+            <h3>Things to Do</h3>
+            <p>Enjoy Yellow Leaf Bay beaches, rainforest zip-lining, volcano tours, fishing charters, and Merriton Landing nightlife.</p>
+          </div>
+          <a href="activities.html" class="btn btn-primary btn-full">View Activities</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-visual" aria-hidden="true">&#128663;</div>
+            <h3>Getting Around</h3>
+            <p>Reserve a rental car near the airport, check Taniti City public bus hours, or rent bikes and helmets locally.</p>
+          </div>
+          <a href="transportation.html" class="btn btn-primary btn-full">View Transportation</a>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>Taniti Government Tourism Department</h4>
+        <p>Your official guide to sandy beaches, tropical rainforests, Merriton Landing, and Taniti City.</p>
+      </div>
+      <div>
+        <h4>Visitor Support &amp; Inquiries</h4>
+        <p>Phone: <a href="tel:+15550192834">+1 (555) 019-2834</a></p>
+        <p>Email: <a href="mailto:visitors@taniti-tourism.gov">visitors@taniti-tourism.gov</a></p>
+        <p>Hours: Daily, 8:00 AM &ndash; 8:00 PM (Local Time)</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p><a href="lodging.html">Book Lodging</a> &bull; <a href="transportation.html">Rent a Car</a> &bull; <a href="faq.html">Travel FAQ</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Taniti Government Tourism Department | Privacy &amp; Terms
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalItemTitle">
+    <div class="modal">
+      <h2 id="modalItemTitle">Request a Reservation</h2>
+      <p style="color:#475467; font-size:0.95rem;">Complete the quick form below to reserve your booking on Taniti.</p>
+      <form id="bookingForm">
+        <label for="guestName">Full Name</label>
+        <input type="text" id="guestName" placeholder="e.g., Jordan Taylor" required>
+        <label for="guestCount">Party Size</label>
+        <select id="guestCount">
+          <option>1–2 Guests</option>
+          <option selected>3–5 Guests (Family)</option>
+          <option>6+ Guests</option>
+        </select>
+        <label for="travelDate">Preferred Date</label>
+        <input type="date" id="travelDate" required>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary btn-full">Confirm Request</button>
+          <button type="button" class="btn btn-secondary" id="closeModalBtn">Close</button>
+        </div>
+      </form>
+      <div class="confirmation-msg" id="confirmationMsg">
+        Reservation request received! A Taniti visitor specialist will confirm your booking via email shortly.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
